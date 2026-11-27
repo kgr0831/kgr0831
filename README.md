@@ -2,19 +2,22 @@
 
 ![Garam Kim · Problem Solver](assets/profile-banner.png)
 
-I build products that put AI to use. AX Engineer Intern at MOAI.
+I find problems and solve them with the technology they need. At MOAI I build internal AI tools as an AX Engineer Intern. At BeeRFriend, a three-person startup, I am the CPO and lead product, development and business planning for the AI companion service VFriend.
 
-[Website](https://kgr0831.github.io/en/) · [Portfolio](portfolio/Garam_Kim_Portfolio_EN.pdf) · [CV](https://kgr0831.github.io/Garam_Kim_CV_EN.pdf) · [garam@moai.co](mailto:garam@moai.co)
+[Website](https://kgr0831.github.io/) · [Portfolio PDF](https://kgr0831.github.io/portfolio.pdf) · [CV](https://kgr0831.github.io/cv/) · [garam@moai.co](mailto:garam@moai.co) (website, portfolio and CV are in Korean)
 
-| Selected work | My contribution |
-| --- | --- |
-| **MOAI** | Admin search, filters, pagination and consistent aggregate counts. Admin feature PR merged. |
-| **[EUM](https://github.com/kgr0831/EUM2)** | Real-time whiteboard in a five-person team. PixiJS v8 / WebGPU renderer, input smoothing and batched updates. Average 23.7 to 58.7 FPS in the original project measurement; hardware and object count were not recorded. |
-| **[Dudri](https://github.com/kgr0831/KOSSCCHTHON_2026)** | AI profiles and community. 1st prize at 2026 KOSSCCHTHON. Post-award work separated generation, versions and publication while preserving hand-written code during visual editing. |
+| Project | Problem found | Solution and result |
+| --- | --- | --- |
+| **[MOAI](https://kgr0831.github.io/projects/moai/)**<br>Internal AI work automation | Sales staff dug up scattered material again before writing each outreach email | A mail tool where AI prepares candidates, evidence and a draft and the account owner approves it. Used by the sales team for real sends. Four more internal tools |
+| **[VFriend](https://kgr0831.github.io/projects/vfriend/)**<br>AI companion service | Fans want to keep meeting characters after the ending; small studios have no capacity for follow-up content (business hypothesis) | A chat with one character that continues into a voice call. Image generation, calls and memory selection built and deployed with the team's original characters |
+| **[EUM](https://kgr0831.github.io/projects/eum/)**<br>AI-native collaborative workspace | A shared whiteboard that slowed down as strokes piled up | Learned unfamiliar graphics techniques with AI and redesigned the structure. Average 23.7 → 58.7 FPS as recorded at the time |
+| **[On Your Mark](https://kgr0831.github.io/projects/on-your-mark/)**<br>AI-native two-player co-op game | Four people aligning models, voice and code into one scene within 24 hours | AI used from planning to build, plus in-game AI radio. Team award at Unity AI Game Jam |
+| **[Remnents of Light](https://kgr0831.github.io/projects/remnents-of-light/)**<br>AI-native game development workflow | With one laptop, fixes thought of away from it could not be tested | A remote agent loop that repeats fix, run and check from Discord commands. First-stage demo and a public gameplay video |
+| **[Dudri](https://kgr0831.github.io/projects/dudri/)**<br>AI-native + agile workflow | Major and year alone do not show what fellow students have actually done | Built alone with AI, refined with teammates' QA, finished in one day. Team grand prize at KOSSCCHTHON 2026 |
 
 ### Other project contributions
 
-- **[Soongsil timetable demo](https://github.com/kgr0831/openSourceProject/tree/main/timetable-demo)** — I made 4,722 class sections from both 2026 terms selectable by term and department. The 108 sections without meeting times stay in the catalog and are excluded from recommendations.
-- **[BeeRFriend careers page](https://beerfriend.co/apply.html)** — I updated the application form so applicants can provide a link or upload a file for each of their CV and portfolio. It flags missing material before submission.
+- **[Soongsil timetable demo](https://github.com/kgr0831/openSourceProject/tree/main/timetable-demo)**: I made 4,722 class sections from both 2026 terms selectable by term and department. The 108 sections without meeting times stay in the catalog and are excluded from recommendations.
+- **[BeeRFriend careers page](https://beerfriend.co/apply.html)**: I updated the application form so applicants can provide a link or upload a file for each of their CV and portfolio. It flags missing material before submission.
 
-TypeScript · Next.js · Python · PixiJS · WebGPU · C · C# · Unity
+Next.js · Node.js · NestJS · FastAPI · PostgreSQL · WebSocket · Socket.IO · PixiJS · Unity 6 · Claude Code · Codex CLI · MCP
