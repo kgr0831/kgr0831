@@ -1,6 +1,6 @@
 한국어 / [English](README.md)
 
-![Garam Kim · Problem Solver](assets/profile-banner.png)
+![Garam Kim · Problem Solver](assets/profile-banner-en.png)
 
 문제를 발견하고 필요한 기술로 해결합니다. MOAI에서 AX Engineer Intern으로 사내 AI 업무 도구를 만듭니다. 3인 창업팀 BeeRFriend에서는 CPO로 AI 컴패니언 서비스 VFriend의 제품, 개발, 사업 구상을 맡고 있습니다.
 

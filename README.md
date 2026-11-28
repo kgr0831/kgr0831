@@ -1,6 +1,6 @@
 [한국어](README.ko.md) / English
 
-![Garam Kim · Problem Solver](assets/profile-banner.png)
+![Garam Kim · Problem Solver](assets/profile-banner-en.png)
 
 I find problems and solve them with the technology they need. At MOAI I build internal AI tools as an AX Engineer Intern. At BeeRFriend, a three-person startup, I am the CPO and lead product, development and business planning for the AI companion service VFriend.
 
