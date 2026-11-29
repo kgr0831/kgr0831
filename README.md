@@ -17,7 +17,8 @@ I find problems and solve them with the technology they need. At MOAI I build in
 
 ### Other project contributions
 
-- **[Soongsil timetable demo](https://github.com/kgr0831/openSourceProject/tree/main/timetable-demo)**: I made 4,722 class sections from both 2026 terms selectable by term and department. The 108 sections without meeting times stay in the catalog and are excluded from recommendations.
+- **[Zeta Voice Call](https://github.com/kgr0831/zeta-voice-call)** — Narration can interrupt a character mid-sentence when chat text arrives a few words at a time. I built a Chrome extension that skips stage directions and speaks each completed line once.
+- **[Soongsil timetable demo](https://github.com/kgr0831/openSourceProject/tree/main/timetable-demo)** — Students can browse 4,722 sections across the two 2026 terms. The 108 sections without meeting times stay in the catalog only. I carried the days and class hours students choose during setup into the timetable editor so they enter them once.
 - **[BeeRFriend careers page](https://beerfriend.co/apply.html)**: I updated the application form so applicants can provide a link or upload a file for each of their CV and portfolio. It flags missing material before submission.
 
 Next.js · Node.js · NestJS · FastAPI · PostgreSQL · WebSocket · Socket.IO · PixiJS · Unity 6 · Claude Code · Codex CLI · MCP
